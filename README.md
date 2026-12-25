@@ -70,8 +70,3 @@ L'interface est dessinée avec **Dear ImGui** sur une fenêtre `WS_EX_LAYERED | 
 - Visual Studio 2022 (ou Build Tools) avec la charge de travail **Développement Desktop en C++**
 - CS2 installé et lancé
 
-### Compilation
-1. Clone le dépôt :
-   ```bash
-   git clone https://github.com/<ton-pseudo>/LINO.git
-   cd LINO
